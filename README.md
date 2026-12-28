@@ -14,7 +14,9 @@
 
 ## 받기
 
-**[새 버전 받기](https://github.com/pm966/kursor/releases/latest)**
+**[kursor 내려받기](https://github.com/pm966/kursor/releases/download/v0.3.1/kursor-setup-0.3.1.exe)**
+
+[압축 파일이나 다른 버전 받기](https://github.com/pm966/kursor/releases/latest)
 
 - `kursor-setup-버전.exe`: 설치해서 쓰는 파일
 - `kursor-버전-windows.zip`: 설치하지 않고 압축만 풀어 쓰는 파일
